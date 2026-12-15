@@ -1,0 +1,205 @@
+{
+  "results": {
+    "homeDesktop": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 6418,
+      "hiddenReveals": 0,
+      "totalReveals": 35,
+      "over": [
+        "circle.[object.SVGAnimatedString]",
+        "g.[object.SVGAnimatedString]",
+        "circle.[object.SVGAnimatedString]"
+      ],
+      "video": {
+        "duration": 32.9,
+        "w": 2880,
+        "h": 1440,
+        "paused": false,
+        "ready": 4,
+        "t": 6.6,
+        "cls": "hero-video is-ready"
+      }
+    },
+    "productDesktop": {
+      "innerWidth": 1440,
+      "scrollWidth": 1440,
+      "scrollHeight": 6576,
+      "hiddenReveals": 1,
+      "totalReveals": 33,
+      "over": [],
+      "video": {
+        "duration": 32.9,
+        "w": 2880,
+        "h": 1440,
+        "paused": false,
+        "ready": 4,
+        "t": 6.7,
+        "cls": "hero-video product-video is-ready"
+      }
+    },
+    "demo": [
+      "running status=执行中 · 2/5",
+      "weekly result=项目周报 · 第 12 周",
+      "research table rows=3 title=桌面 AI Agent 竞品简报",
+      "bugfix diff lines=7 tests=3",
+      "digest items=4 title=每日简报 · 12 月 15 日",
+      "stop status=stopped stayed=true text=已停止本次任务。剩余 4 个步骤没有执行，也没有产生任何更改。"
+    ],
+    "probe-home-1920": {
+      "sw": 1920,
+      "iw": 1920,
+      "overflow": false,
+      "over": [],
+      "hiddenReveals": 3
+    },
+    "probe-product-1920": {
+      "sw": 1920,
+      "iw": 1920,
+      "overflow": false,
+      "over": [],
+      "hiddenReveals": 19
+    },
+    "probe-home-1280": {
+      "sw": 1280,
+      "iw": 1280,
+      "overflow": false,
+      "over": [
+        "circle.[object.SVGAnimatedString]",
+        "g.[object.SVGAnimatedString]",
+        "circle.[object.SVGAnimatedString]"
+      ],
+      "hiddenReveals": 7
+    },
+    "probe-product-1280": {
+      "sw": 1280,
+      "iw": 1280,
+      "overflow": false,
+      "over": [],
+      "hiddenReveals": 22
+    },
+    "probe-home-1024": {
+      "sw": 1024,
+      "iw": 1024,
+      "overflow": false,
+      "over": [
+        "circle.[object.SVGAnimatedString]",
+        "g.[object.SVGAnimatedString]",
+        "circle.[object.SVGAnimatedString]"
+      ],
+      "hiddenReveals": 9
+    },
+    "probe-product-1024": {
+      "sw": 1024,
+      "iw": 1024,
+      "overflow": false,
+      "over": [],
+      "hiddenReveals": 4
+    },
+    "probe-home-768": {
+      "sw": 768,
+      "iw": 768,
+      "overflow": false,
+      "over": [
+        "circle.[object.SVGAnimatedString]",
+        "g.[object.SVGAnimatedString]",
+        "circle.[object.SVGAnimatedString]"
+      ],
+      "hiddenReveals": 5
+    },
+    "probe-product-768": {
+      "sw": 768,
+      "iw": 768,
+      "overflow": false,
+      "over": [],
+      "hiddenReveals": 13
+    },
+    "probe-home-390": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false,
+      "over": [
+        "circle.[object.SVGAnimatedString]",
+        "g.[object.SVGAnimatedString]",
+        "circle.[object.SVGAnimatedString]"
+      ],
+      "hiddenReveals": 3
+    },
+    "probe-product-390": {
+      "sw": 390,
+      "iw": 390,
+      "overflow": false,
+      "over": [],
+      "hiddenReveals": 11
+    },
+    "probe-home-360": {
+      "sw": 360,
+      "iw": 360,
+      "overflow": false,
+      "over": [
+        "circle.[object.SVGAnimatedString]",
+        "g.[object.SVGAnimatedString]",
+        "circle.[object.SVGAnimatedString]"
+      ],
+      "hiddenReveals": 5
+    },
+    "probe-product-360": {
+      "sw": 360,
+      "iw": 360,
+      "overflow": false,
+      "over": [],
+      "hiddenReveals": 13
+    },
+    "mobileMenu": {
+      "expanded": "true",
+      "closed": true
+    },
+    "homeMobile": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 7894,
+      "hiddenReveals": 3,
+      "totalReveals": 35,
+      "over": [
+        "circle.[object.SVGAnimatedString]",
+        "g.[object.SVGAnimatedString]",
+        "circle.[object.SVGAnimatedString]"
+      ],
+      "video": {
+        "duration": 32.9,
+        "w": 2880,
+        "h": 1440,
+        "paused": false,
+        "ready": 4,
+        "t": 7.3,
+        "cls": "hero-video is-ready"
+      }
+    },
+    "productMobile": {
+      "innerWidth": 390,
+      "scrollWidth": 390,
+      "scrollHeight": 9478,
+      "hiddenReveals": 8,
+      "totalReveals": 33,
+      "over": [],
+      "video": {
+        "duration": 32.9,
+        "w": 2880,
+        "h": 1440,
+        "paused": false,
+        "ready": 4,
+        "t": 4.5,
+        "cls": "hero-video product-video is-ready"
+      }
+    },
+    "mobileDemo": {
+      "logClientH": 523,
+      "logScrollH": 1102,
+      "logScrollTop": 564,
+      "winW": 350,
+      "winH": 664.453125,
+      "resTop": 16
+    }
+  },
+  "issues": []
+}
