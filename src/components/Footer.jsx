@@ -55,7 +55,7 @@ export default function Footer({ page = 'home' }) {
           <p>
             把好奇心做成软件。
             <br />
-            一间专注于 AI Agent 与桌面体验的独立工作室。
+            专注 AI Agent 与桌面体验。
           </p>
           <a className="footer-github" href={SITE.github} target="_blank" rel="noopener noreferrer">
             <GitHubIcon size={18} />

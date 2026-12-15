@@ -66,7 +66,7 @@ function Hero() {
         <div className="hero-copy reveal-on-load" style={{ '--d': '400ms' }}>
           <p className="hero-cn-name">Liveliness-Studio</p>
           <p className="hero-lede">
-            我们是一间把好奇心做成软件的独立工作室。从桌面工具到 AI Agent，我们相信好的软件不只是可用——它应当有生命力，能理解你，也能主动把事情做完。
+            我们把好奇心做成软件。从桌面工具到 AI Agent，好的软件不只是可用——它应当有生命力，能理解你，也能主动把事情做完。
           </p>
           <div className="hero-actions">
             <a className="btn btn-amber btn-lg" href="./sprightwork.html">
@@ -131,7 +131,7 @@ function StudioSection() {
           </h2>
           <div className="studio-copy" data-reveal style={{ '--d': '120ms' }}>
             <p className="studio-lead">
-              Liveliness-Studio 是一间小而专注的独立工作室。我们写代码，也做设计；研究智能体，也在意一个按钮按下去的触感。
+              Liveliness-Studio 小而专注。我们写代码，也做设计；研究智能体，也在意一个按钮按下去的触感。
             </p>
             <p>
               我们把软件当作有生命的东西来养：它应当感知上下文，理解目标，主动推进，并在不恰当的时刻懂得停下来询问。这正是 Sprightwork 的起点。
@@ -394,7 +394,7 @@ function ContactSection() {
               </a>
             </div>
             <p className="mono contact-fine">
-              LIVELINESS-STUDIO / INDEPENDENT SOFTWARE STUDIO / EST. IN THE ORBIT
+              LIVELINESS-STUDIO / MAKE SOFTWARE ALIVE / EST. IN THE ORBIT
             </p>
           </div>
         </div>
