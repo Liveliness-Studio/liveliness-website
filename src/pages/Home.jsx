@@ -379,7 +379,6 @@ function TeamSection() {
                   className="team-avatar"
                   src={m.avatar}
                   alt={`${m.name} 头像`}
-                  loading="lazy"
                   width="320"
                   height="320"
                 />
