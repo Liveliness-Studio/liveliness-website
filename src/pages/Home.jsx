@@ -13,7 +13,7 @@ import {
   ArrowUpRight,
   GitHubIcon,
 } from '../components/Icons.jsx';
-import { HERO_TAGS, PRINCIPLES, SITE, SYSTEM_INDEX } from '../data/site.js';
+import { HERO_TAGS, PRINCIPLES, SITE, SYSTEM_INDEX, TEAM_MEMBERS } from '../data/site.js';
 
 const TICKER_ITEMS = [
   'AI AGENTS',
@@ -353,13 +353,68 @@ function PrinciplesSection() {
   );
 }
 
+function TeamSection() {
+  return (
+    <section className="section section-team" id="team">
+      <div className="container">
+        <div className="section-top" data-reveal>
+          <span className="overline">05 / THE CREW</span>
+          <span className="overline overline-end">SMALL TEAM, SERIOUS CODE</span>
+        </div>
+
+        <div className="team-head">
+          <h2 className="display-h2" data-reveal>
+            幕后的人<span className="amber-text">/</span>
+          </h2>
+          <p data-reveal style={{ '--d': '100ms' }}>
+            小团队，大专注。这里的每个人都在写代码，也都对作品负责。
+          </p>
+        </div>
+
+        <div className="team-grid">
+          {TEAM_MEMBERS.map((m, i) => (
+            <article className="team-card" key={m.id} data-reveal style={{ '--d': `${i * 110}ms` }}>
+              <div className="team-avatar-wrap">
+                <img
+                  className="team-avatar"
+                  src={m.avatar}
+                  alt={`${m.name} 头像`}
+                  loading="lazy"
+                  width="320"
+                  height="320"
+                />
+                <span className="team-no mono">[ {m.no} ]</span>
+              </div>
+              <div className="team-info">
+                <div className="team-name-row">
+                  <h3 className="team-name">{m.name}</h3>
+                  <span className="mono team-en">{m.en}</span>
+                </div>
+                <p className="mono team-role">
+                  {m.role} / {m.roleEn}
+                </p>
+                <p className="team-bio">{m.bio}</p>
+                <ul className="team-focus" aria-label="负责方向">
+                  {m.focus.map((f) => (
+                    <li key={f}>{f}</li>
+                  ))}
+                </ul>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function ContactSection() {
   return (
     <section className="contact" id="contact">
       <div className="contact-lines" aria-hidden="true" />
       <div className="container">
         <div className="section-top section-top-dark" data-reveal>
-          <span className="overline">05 / NEXT</span>
+          <span className="overline">06 / NEXT</span>
           <span className="overline overline-end">OPEN FOR COLLABORATION</span>
         </div>
 
@@ -417,6 +472,7 @@ export default function Home() {
         <FlagshipSection />
         <IndexSection />
         <PrinciplesSection />
+        <TeamSection />
         <ContactSection />
       </main>
       <Footer page="home" />

@@ -85,6 +85,31 @@ export const PRINCIPLES = [
   },
 ];
 
+export const TEAM_MEMBERS = [
+  {
+    id: 'ye-leng',
+    no: '01',
+    name: '叶冷',
+    en: 'YE LENG',
+    role: '程序员',
+    roleEn: 'SOFTWARE ENGINEER',
+    avatar: './team/ye-leng.jpg',
+    bio: '写代码的人。负责把想法落成可运行的软件，从桌面应用到 AI Agent 的核心逻辑。',
+    focus: ['桌面开发', 'Agent 核心'],
+  },
+  {
+    id: 'easy-colorful',
+    no: '02',
+    name: 'EasyColorful',
+    en: 'EASYCOLORFUL',
+    role: '程序员',
+    roleEn: 'SOFTWARE ENGINEER',
+    avatar: './team/easy-colorful.jpg',
+    bio: '写代码的人。负责工程实现与系统搭建，让每一层结构都足够稳、足够快。',
+    focus: ['工程实现', '系统架构'],
+  },
+];
+
 export const STUDIO_PLATES = [
   {
     id: '001',
